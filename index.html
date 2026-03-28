@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunkoji Sai Navadeep | Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(255,255,255,0.95);
+            border-radius: 15px;
+            margin: 30px 0;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            font-size: 3em;
+            color: #1a237e;
+            margin-bottom: 10px;
+        }
+        .tagline {
+            font-size: 1.3em;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        .links {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+        .links a {
+            text-decoration: none;
+            background: #1a237e;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+        .links a:hover {
+            background: #0d47a1;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        section {
+            background: white;
+            margin: 30px 0;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        h2 {
+            color: #1a237e;
+            font-size: 2em;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        .project {
+            margin: 25px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            border-radius: 8px;
+        }
+        .project h3 {
+            color: #0d47a1;
+            margin-bottom: 10px;
+            font-size: 1.4em;
+        }
+        .project .tech {
+            color: #888;
+            font-style: italic;
+            margin-bottom: 10px;
+            font-size: 0.95em;
+        }
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .skill-category {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .skill-category h3 {
+            color: #1a237e;
+            margin-bottom: 12px;
+        }
+        .skill-category ul {
+            list-style: none;
+        }
+        .skill-category li {
+            padding: 6px 0;
+            color: #555;
+        }
+        .skill-category li:before {
+            content: "▸ ";
+            color: #667eea;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            font-size: 0.95em;
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            .tagline { font-size: 1.1em; }
+            section { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sunkoji Sai Navadeep</h1>
+            <p class="tagline">Computer Science Student | AI Enthusiast | Full-Stack Developer</p>
+            <p>Manipal Institute of Technology, Bangalore | B.Tech CSE | First Year</p>
+            <div class="links">
+                <a href="https://github.com/Navadeep1830" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/sainavadeep-sunkoji-433098376" target="_blank">LinkedIn</a>
+                <a href="https://docs.google.com/document/d/1bypQmZe5zbvV9Zb-gROzPHL3BN6vLMxy86gnp6SVaT0/edit" target="_blank">Resume</a>
+                <a href="mailto:navadeep7894@gmail.com">Contact Me</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>About Me</h2>
+            <p>Engineering student at Manipal Institute of Technology Bengaluru, passionate about AI, automation, hackathons, and building full-stack applications. Interested in fintech, scam detection, and competitive programming. I actively participate in hackathons and constantly explore new technologies to create impactful projects.</p>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            
+            <div class="project">
+                <h3>MindForge AI</h3>
+                <p class="tech">HTML | CSS | JavaScript | Node.js</p>
+                <p>Built an AI-powered combined platform focused on mental wellness, cognitive training, and adaptive learning. Developed dynamic frontend with real-time study tools and adaptive content delivery. Submitted as a full-stack web application for the AMD Slingshot Hackathon 2026.</p>
+            </div>
+
+            <div class="project">
+                <h3>Satark AI - Scammer Trap Web Extension</h3>
+                <p class="tech">HTML | CSS | JavaScript | ChatGPT API</p>
+                <p>Developed a browser extension that turns ChatGPT into a honeypot system to waste scammers' time and extract their details. Designed AI-driven conversations to simulate realistic victim behavior and trap fraudulent actors. Integrated automated response generation via ChatGPT API for seamless real-time scammer engagement.</p>
+            </div>
+
+            <div class="project">
+                <h3>StudyPulse AI</h3>
+                <p class="tech">AI/ML | Python | System Design</p>
+                <p>Conceptualized an AI-based study failure pattern detection and adaptive recovery system for Indian college students. Designed system architecture to identify at-risk students using behavioral and academic data patterns. Submitted for the AI for Bharat Hackathon under the AI for Learning & Developer Productivity track.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <ul>
+                        <li>Java</li>
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                        <li>HTML & CSS</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Frameworks & Tools</h3>
+                    <ul>
+                        <li>Node.js</li>
+                        <li>React (Basics)</li>
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>AI & APIs</h3>
+                    <ul>
+                        <li>OpenAI API</li>
+                        <li>Gemini API</li>
+                        <li>ChatGPT API</li>
+                        <li>Prompt Engineering</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Concepts</h3>
+                    <ul>
+                        <li>OOP</li>
+                        <li>Data Structures & Algorithms</li>
+                        <li>Web Development</li>
+                        <li>REST APIs</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Hackathons</h2>
+            <div class="project">
+                <h3>AMD Slingshot Hackathon 2026</h3>
+                <p>Built MindForge AI, a cognitive wellness and adaptive learning platform.</p>
+            </div>
+            <div class="project">
+                <h3>AI for Bharat Hackathon</h3>
+                <p>Submitted StudyPulse AI for Phase 1 idea submission round.</p>
+            </div>
+            <div class="project">
+                <h3>Cybersecurity Hackathon</h3>
+                <p>Developed Satark AI, a scam detection and honeypot web browser extension.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Sunkoji Sai Navadeep. All rights reserved.</p>
+            <p>Based in Hyderabad, India | +91 8074540985 | navadeep7894@gmail.com</p>
+        </footer>
+    </div>
+</body>
+</html>
